@@ -24,9 +24,8 @@ I build a lot of my side projects around IPL cricket because it's the one subjec
 
 | Project | What it is |
 |---|---|
-| **Paw Byte** | a collage portal with gen AI assistant with DRF API Integration. Doing this with my team <3 |
+| **PawConnect** | a collage portal with DRF, and full campus centralize portal. Doing this with my team <3 |
 | **IPL Cricket App** | Teams, players, venues, matches, seat booking — full DRF app themed around IPL |
-| **WebDeb** | Personal portfolio — React + Vite |
 
 <br>
 
