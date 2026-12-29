@@ -15,9 +15,6 @@ Still in college, still figuring things out — but I ship. Mostly backend stuff
 
 I build a lot of my side projects around IPL cricket because it's the one subject I never get bored writing code for.
 
--  3rd-year CS diploma student
--  Python, Django, and just JS/React when need
-
 <br>
 
 ## Fresh Project 
