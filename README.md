@@ -13,8 +13,8 @@ Still in college, still figuring things out — but I ship. Mostly backend stuff
 
 | Project | What it is |
 |---|---|
-| **PawConnect** | a collage portal with DRF, and full campus centralize portal. Doing this with my team <3 |
-| **IPL Cricket App** | Teams, players, venues, matches, seat booking — full DRF app themed around IPL |
+| **PawConnect** | a collage campus centralize portal with DRF, Doing this with my team <3 |
+| **IPL Cricket App** | Teams, players, venues, matches, seat booking with JWT endpointes — full DRF app themed around IPL |
 
 ## stack
 
