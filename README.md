@@ -16,7 +16,7 @@ Still in college, still figuring things out — but I ship. Mostly backend stuff
 | **PawConnect** | a collage campus centralize portal with DRF, Doing this with my team <3 |
 | **IPL Cricket App** | Teams, players, venues, matches, seat booking with JWT endpointes — full DRF app themed around IPL |
 
-## stack
+## TechStack
 
 
 ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
