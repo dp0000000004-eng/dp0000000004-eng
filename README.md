@@ -30,6 +30,3 @@ Still in college, still figuring things out — but I ship. Mostly backend stuff
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debasish-p-d1)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dp0000000004@gmail.com)
-
-
-<sub>currently debugging something at 2am, probably not a playing game any more Y-Y</sub>
